@@ -102,7 +102,7 @@ Tilnefna skal hópstjóra sem skráir sig í ákveðinn hóp undir „Hópverkef
 
 Útbúa skal hóp jafnvel ef verkefnið er unnið sem einstaklingsverkefni.
 
-Hópstjóri skal skila fyrir hönd allra í Canvas í seinasta lagi föstudaginn 10. apríl 2026.
+Hópstjóri skal skila fyrir hönd allra í Canvas í seinasta lagi föstudaginn ~10.~ 17. apríl 2026.
 
 Mikilvægt er að öll skil séu gerð í hóp annars munu ekki allir nemendur fá einkunn.
 
@@ -133,8 +133,9 @@ Sett verða fyrir ([sjá nánar í kynningu á áfanga](https://github.com/veffo
 
 ---
 
-> Útgáfa 0.1
+> Útgáfa 0.2
 
 | Útgáfa | Breyting      |
 | ------ | ------------- |
 | 0.1    | Fyrsta útgáfa |
+| 0.2    | Lengri skilafrestur |
